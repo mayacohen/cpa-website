@@ -1,0 +1,162 @@
+/* ===== Modal Overlay ===== */
+.modal {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background-color: rgba(17, 24, 39, 0.55); // dark neutral overlay
+  backdrop-filter: blur(2px);
+
+  padding: 16px;
+}
+
+/* ===== Modal Card ===== */
+.modal-content {
+  width: 100%;
+  max-width: 520px;
+  background-color: #ffffff;
+  border-radius: 14px;
+  padding: 28px 28px 32px;
+  position: relative;
+
+  box-shadow:
+    0 10px 25px rgba(0, 0, 0, 0.15),
+    0 4px 10px rgba(0, 0, 0, 0.08);
+
+  animation: modalFadeIn 0.2s ease-out;
+}
+
+/* ===== Close Button ===== */
+.close-btn {
+  position: absolute;
+  top: 16px;
+  inset-inline-end: 16px;
+
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: none;
+  background: transparent;
+
+  font-size: 1.25rem;
+  line-height: 1;
+  cursor: pointer;
+  color: #6b7280;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  transition: background-color 0.15s ease, color 0.15s ease;
+
+  &:hover {
+    background-color: #f3f4f6;
+    color: #111827;
+  }
+}
+
+/* ===== Form Layout ===== */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* ===== Form Group ===== */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+
+  label {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #374151;
+  }
+}
+
+/* ===== Inputs ===== */
+.form-control {
+  height: 42px;
+  padding: 0 12px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  background-color: #ffffff;
+
+  font-size: 0.9rem;
+  color: #111827;
+
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+
+  &:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+  }
+
+  &[type='file'] {
+    padding: 8px;
+    height: auto;
+    cursor: pointer;
+  }
+}
+
+/* ===== Error Messages ===== */
+.text-danger {
+  font-size: 0.8rem;
+  color: #dc2626;
+  margin-top: 2px;
+}
+
+/* ===== Submit Button ===== */
+.form-button {
+  margin-top: 8px;
+  height: 44px;
+  border-radius: 10px;
+  border: none;
+
+  background-color: #2563eb;
+  color: #ffffff;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+
+  transition: background-color 0.15s ease, box-shadow 0.15s ease;
+
+  &:hover:not(:disabled) {
+    background-color: #1d4ed8;
+    box-shadow: 0 6px 16px rgba(37, 99, 235, 0.3);
+  }
+
+  &:disabled {
+    background-color: #9ca3af;
+    cursor: not-allowed;
+  }
+}
+
+/* ===== Animations ===== */
+@keyframes modalFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* ===== RTL Support ===== */
+html[dir='rtl'] {
+  .modal-content {
+    text-align: right;
+  }
+
+  label {
+    text-align: right;
+  }
+}

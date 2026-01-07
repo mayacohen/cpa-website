@@ -1,0 +1,47 @@
+{
+  "HEADER": {
+    "ABOUT": "אודות",
+    "CAREERS": "קריירה",
+    "SERVICES": "השירותים שלנו"
+  },
+  "LANG": {
+    "HE": "עברית",
+    "EN": "אנגלית"
+  },
+  "ADDRESS": {
+    "OFFICE": "המשרדים שלנו",
+    "TLV": "סניף תל אביב",
+    "TLV_LOC": "בית אמות משפט, שאול המלך 8 תל אביב ת.ד. 40028 מיקוד 6140001",
+    "TLV_PHONE": "טלפון: 03-7773555",
+    "NORTH": "סניף עפולה",
+    "NORTH_LOC": "בניין עטרת, רח' יהושע חנקין 34, ת.ד. 16602, עפולה 1825449",
+    "NORTH_PHONE": "טלפון: 04-6484777"
+  },
+  "ERROR":{
+	  "ERROR":"אופס! קרתה שגיאה",
+	  "CLICK":"לחצו ",
+	  "HERE":"כאן",
+	  "RET":" כדי לחזור לאתר."
+  },
+  "JOBS": {
+	  "GENERIC":"We are always looking for talented professionals. If you would like to apply, please email your CV to: jobs@example.com",
+	  "WRONG MESSAGE": "Something went wrong. Please try again.",
+	  "FNAME": "First Name",
+	  "FNAME_REQ":"First name is required.",
+	  "FNAME_MIN":"First Name must be at least 3 characters.",
+	  "FNAME_MAX":"First Name must be at most 15 characters.",
+	  "LNAME": "Last Name",
+	  "LNAME_REQ":"Last name is required.",
+	  "LNAME_MIN":"Last Name must be at least 3 characters.",
+	  "LNAME_MAX":"Last Name must be at most 30 characters.",
+	  "EMAIL": "Email",
+	  "EMAIL_REQ":"Email is required.",
+	  "EMAIL_VALID":"Enter a valid email.",
+	  "PHONE": "Phone Number",
+	  "PHONE_REQ":"Phone number is required.",
+	  "PHONE_VALID":"Enter a valid phone number.",
+	  "CV": "Resume",
+	  "CV_REQ":"Resume is required.",
+	  "SUBMIT":"Submit"
+  }
+}

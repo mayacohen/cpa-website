@@ -1,0 +1,48 @@
+{
+  "HEADER": {
+    "ABOUT": "About",
+    "CAREERS": "Careers",
+	"SERVICES": "Our Services"
+  },
+  "LANG":
+  {
+	  "HE":"Heb",
+	  "EN": "Eng"
+  },
+  "ADDRESS":{
+	  "OFFICE": "Our Office",
+	  "TLV" :"Tel Aviv Branch",
+	  "TLV_LOC": "Amot Mishpat Building, Sha'ul Ha'Melech 8, Tel Aviv, Mail-Box 40028, ZipCode 6140001",
+	  "TLV_PHONE": "Phone Number: 03-7773555",
+	  "NORTH" :"Aphula Branch",
+	  "NORTH_LOC": "Atteret Bulilding, Yehosha Chankin 34, Aphula, Mail-box 16602, ZipCode 1825449",
+	  "NORTH_PHONE": "Phone Number:04-6484777"
+  },
+  "ERROR":{
+	  "ERROR":"An error occured.",
+	  "CLICK":"Click ",
+	  "HERE":"Here",
+	  "RET":" to return."
+  },
+  "JOBS": {
+	  "GENERIC":"We are always looking for talented professionals. If you would like to apply, please email your CV to: jobs@example.com",
+	  "WRONG MESSAGE": "Something went wrong. Please try again.",
+	  "FNAME": "First Name",
+	  "FNAME_REQ":"First name is required.",
+	  "FNAME_MIN":"First Name must be at least 3 characters.",
+	  "FNAME_MAX":"First Name must be at most 15 characters.",
+	  "LNAME": "Last Name",
+	  "LNAME_REQ":"Last name is required.",
+	  "LNAME_MIN":"Last Name must be at least 3 characters.",
+	  "LNAME_MAX":"Last Name must be at most 30 characters.",
+	  "EMAIL": "Email",
+	  "EMAIL_REQ":"Email is required.",
+	  "EMAIL_VALID":"Enter a valid email.",
+	  "PHONE": "Phone Number",
+	  "PHONE_REQ":"Phone number is required.",
+	  "PHONE_VALID":"Enter a valid phone number.",
+	  "CV": "Resume",
+	  "CV_REQ":"Resume is required.",
+	  "SUBMIT":"Submit"
+  }
+}

@@ -1,1 +1,30 @@
 /* You can add global styles to this file, and also import other style files */
+body, html
+{
+    margin: 0;
+    padding: 0;
+    font-family: "Rubik", sans-serif;
+}
+.rubik-regular {
+  font-family: "Rubik", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.rubik-bold {
+  font-family: "Rubik", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.rubik-regular-italic {
+  font-family: "Rubik", sans-serif;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.rubik-bold-italic {
+  font-family: "Rubik", sans-serif;
+  font-weight: 700;
+  font-style: italic;
+}
